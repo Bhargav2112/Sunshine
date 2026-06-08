@@ -1,0 +1,109 @@
+@import url('https://fonts.googleapis.com/css2?family=Noto+Serif+Gujarati:wght@500;600;700&family=Noto+Sans+Gujarati:wght@400;500;600;700&family=Inter:wght@400;500;600;700;800&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 43 50% 95%;
+    --foreground: 146 56% 18%;
+    --card: 0 0% 100%;
+    --card-foreground: 146 56% 18%;
+    --popover: 0 0% 100%;
+    --popover-foreground: 146 56% 18%;
+    --primary: 144 52% 24%;
+    --primary-foreground: 0 0% 100%;
+    --secondary: 130 31% 94%;
+    --secondary-foreground: 146 56% 18%;
+    --muted: 130 31% 94%;
+    --muted-foreground: 144 20% 38%;
+    --accent: 40 47% 57%;
+    --accent-foreground: 146 56% 18%;
+    --destructive: 4 65% 48%;
+    --destructive-foreground: 0 0% 100%;
+    --border: 42 34% 82%;
+    --input: 42 34% 82%;
+    --ring: 40 47% 57%;
+    --chart-1: 12 76% 61%;
+    --chart-2: 173 58% 39%;
+    --chart-3: 197 37% 24%;
+    --chart-4: 43 74% 66%;
+    --chart-5: 27 87% 67%;
+    --radius: 1.25rem;
+    --font-heading: "Noto Serif Gujarati", Georgia, serif;
+    --font-body: "Noto Sans Gujarati", "Inter", ui-sans-serif, system-ui, sans-serif;
+    --font-display: "Inter", "Noto Sans Gujarati", ui-sans-serif, system-ui, sans-serif;
+    --font-mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;
+    --sidebar-background: 0 0% 98%;
+    --sidebar-foreground: 240 5.3% 26.1%;
+    --sidebar-primary: 240 5.9% 10%;
+    --sidebar-primary-foreground: 0 0% 98%;
+    --sidebar-accent: 240 4.8% 95.9%;
+    --sidebar-accent-foreground: 240 5.9% 10%;
+    --sidebar-border: 220 13% 91%;
+    --sidebar-ring: 217.2 91.2% 59.8%;
+  }
+
+  .dark {
+    --background: 146 58% 9%;
+    --foreground: 43 50% 95%;
+    --card: 146 52% 14%;
+    --card-foreground: 43 50% 95%;
+    --popover: 146 52% 14%;
+    --popover-foreground: 43 50% 95%;
+    --primary: 130 31% 94%;
+    --primary-foreground: 146 56% 18%;
+    --secondary: 146 40% 16%;
+    --secondary-foreground: 43 50% 95%;
+    --muted: 146 40% 16%;
+    --muted-foreground: 43 20% 76%;
+    --accent: 40 47% 57%;
+    --accent-foreground: 146 56% 18%;
+    --destructive: 4 65% 48%;
+    --destructive-foreground: 0 0% 100%;
+    --border: 145 28% 24%;
+    --input: 145 28% 24%;
+    --ring: 40 47% 57%;
+    --chart-1: 220 70% 50%;
+    --chart-2: 160 60% 45%;
+    --chart-3: 30 80% 55%;
+    --chart-4: 280 65% 60%;
+    --chart-5: 340 75% 55%;
+    --sidebar-background: 240 5.9% 10%;
+    --sidebar-foreground: 240 4.8% 95.9%;
+    --sidebar-primary: 224.3 76.3% 48%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 240 3.7% 15.9%;
+    --sidebar-accent-foreground: 240 4.8% 95.9%;
+    --sidebar-border: 240 3.7% 15.9%;
+    --sidebar-ring: 217.2 91.2% 59.8%;
+  }
+}
+
+
+
+@layer base {
+  * {
+    @apply border-border outline-ring/50;
+  }
+
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    @apply bg-background text-foreground font-body;
+    text-rendering: optimizeLegibility;
+  }
+
+  :focus-visible {
+    outline: 2px solid hsl(var(--accent));
+    outline-offset: 4px;
+  }
+
+  ::selection {
+    background: hsl(var(--accent));
+    color: hsl(var(--accent-foreground));
+  }
+}
